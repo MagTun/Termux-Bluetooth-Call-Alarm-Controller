@@ -1,3 +1,5 @@
+[![License: MITNC-1.0](https://shields.io)](https://github.com)
+
 # 🎧 Bluetooth Headset Automation (Root)
 
 **Stop Alarms & Speed Dial with Bluetooth Buttons**
@@ -82,5 +84,5 @@ Bash
   sleep 60
   su -c "sh $HOME/bt_call_alarmstop.sh" >/dev/null 2>&1
 ) &```
-[![License: MITNC-1.0](https://shields.io)](https://github.com)
+
 
