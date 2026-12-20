@@ -1,4 +1,5 @@
-[![License: MITNC-1.0](https://shields.io)](https://github.com)
+[![License: MITNC-1.0](https://shields.io)](./LICENSE)
+
 
 # 🎧 Bluetooth Headset Automation (Root)
 
